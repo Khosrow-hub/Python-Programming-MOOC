@@ -1,0 +1,7 @@
+name = input("Given name: ")
+familyName = input("Family name: ")
+streetAddress = input("Street address: ")
+cityPostal = input("City and postal code: ")
+print(name+" "+familyName)
+print(streetAddress)
+print(cityPostal)
