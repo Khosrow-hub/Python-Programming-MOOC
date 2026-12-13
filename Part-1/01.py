@@ -1,0 +1,7 @@
+print("Aapo")
+print("Eero")
+print("Juhani")
+print("Lauri")
+print("Simone")
+print("Timo")
+print("Tuomas")
