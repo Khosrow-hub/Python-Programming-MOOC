@@ -1,0 +1,7 @@
+print(5, end="")
+print("+", end="")
+print("8", end="")
+print("-", end="")
+print("4", end="")
+print("=", end="")
+print(5+4-4, end="")
